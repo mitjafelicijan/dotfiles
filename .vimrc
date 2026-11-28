@@ -5,7 +5,6 @@ call plug#begin()
 	Plug 'airblade/vim-gitgutter'
 	Plug 'mitjafelicijan/sniper.vim'
 	Plug 'junegunn/vim-easy-align'
-	Plug 'nelsyeung/twig.vim'
 call plug#end()
 
 set nocompatible encoding=utf8 spelllang=en_us laststatus=2 tabstop=4 shiftwidth=4
@@ -34,8 +33,6 @@ nmap <silent> gr    :ALEFindReferences -quickfix<CR>:sleep 100m<CR>:copen<CR>
 nmap <silent> gd    :ALEGoToDefinition<CR>
 nmap <silent> re    :ALERename<CR>
 imap <C-n>          <Plug>(ale_complete)
-imap <C-x><C-o>     <Plug>(ale_complete)
-xnoremap <Leader>a  :EasyAlign 
 
 let g:ale_hover_to_floating_preview = 1
 let g:ale_detail_to_floating_preview = 1

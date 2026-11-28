@@ -4,7 +4,4 @@
 # Install
 git clone --recursive git@github.com:mitjafelicijan/dotfiles.git ~/.dotfiles
 cd ~/.dotfiles && stow .
-
-# Update all submodules
-git submodule update --remote --recursive
 ```

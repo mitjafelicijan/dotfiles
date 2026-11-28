@@ -11,4 +11,3 @@ picom --vsync --backend glx &
 
 pulseaudio --start
 exec dbus-run-session i3
-# exec dbus-run-session glitch

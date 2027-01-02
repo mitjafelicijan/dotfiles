@@ -17,6 +17,7 @@ vim.api.nvim_set_hl(0, "FloatBorder", { link = "NormalFloat" })
 -- Additional plugins
 
 vim.pack.add({
+	"https://github.com/mitjafelicijan/sniper.vim",
 	"https://github.com/ctrlpvim/ctrlp.vim",
 	"https://github.com/airblade/vim-gitgutter",
 })

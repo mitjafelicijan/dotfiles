@@ -113,6 +113,19 @@ worldclocks() {
 	printf "%-18s %s\n" "New York:" "$(TZ='America/New_York' date +'%a %H:%M')"
 }
 
+package() {
+	if (( $# != 2 )); then
+		echo "Usage: package NAME VERSION" >&2
+		return 2
+	fi
+
+	local tag="v$2"
+
+	git tag -a "$tag" -m "Release $tag" || return
+	git archive --format=tar.gz --prefix="$1-$tag/" -o "$1-$tag.tar.gz" "$tag" -- . ':(exclude)AGENTS.md' || return
+	git tag -d "$tag"
+}
+
 record() {
 	mkdir -p "$HOME/Videos"
 	win=$(xwininfo -int | awk '/Window id:/{print $4; exit}')
